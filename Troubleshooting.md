@@ -1,3 +1,8 @@
+* **Build Failing for React Native iOS, “Yogakit Module Not Found” Error**
+
+Check Podfile iOS version vs XCode iOS version
+
+
 * **Build Failing for React Native iOS, “Multiple commands produce” Error**
 
 1. Click Your Xcode project Name on project files
